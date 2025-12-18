@@ -1,0 +1,119 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+/* iframe içindeki root */
+.widget-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 12px;
+  background: transparent;
+}
+
+/* Chat widget kartı */
+.chat-widget {
+  box-sizing: border-box;
+  width: 360px;
+  height: 520px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  border: 1px solid #e2e2e2;
+  overflow: hidden;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.chat-header {
+  padding: 10px 14px;
+  background: #111827;
+  color: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-header-title {
+  font-weight: 600;
+}
+
+.chat-status {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #f3f4f6;
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-row.bot {
+  justify-content: flex-start;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 8px 10px;
+  border-radius: 12px;
+  line-height: 1.4;
+}
+
+.message-bubble.user {
+  background: #4f46e5;
+  color: #ffffff;
+  border-bottom-right-radius: 2px;
+}
+
+.message-bubble.bot {
+  background: #ffffff;
+  color: #111827;
+  border-bottom-left-radius: 2px;
+}
+
+.chat-input-bar {
+  padding: 8px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  gap: 8px;
+  background: #ffffff;
+}
+
+.chat-input {
+  flex: 1;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  padding: 8px 12px;
+  outline: none;
+  font-size: 14px;
+}
+
+.chat-input:focus {
+  border-color: #4f46e5;
+}
+
+.chat-send-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0 14px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}

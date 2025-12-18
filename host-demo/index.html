@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Host Sayfa – Script ile Ably Chat Gömme</title>
+  </head>
+  <body>
+    <h1>Bu senin normal siten</h1>
+    <p>
+      Sağ altta loader.js ile gömülen, Ably kanalına bağlı chat widget çıkacak.
+    </p>
+
+    <script
+      src="./loader.js"
+      data-widget-url="http://localhost:5173"
+      data-api-base="http://localhost:3001"
+      data-project-id="demo-project"
+      data-channel-id="homepage"
+      data-welcome="Merhaba, Chat-Core ekibine giden mesajlarını buradan yazabilirsin."
+    ></script>
+  </body>
+</html>
